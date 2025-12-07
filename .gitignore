@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.env/
+
+# Streamlit cache
+.streamlit/
+
+# Dataset
+data/raw/
+data/raw/*
+*.csv
+
+# Index BM25 (biar repo lu nggak jadi museum file gede)
+index/bm25_index.pkl
+index/metadata.pkl
+index/*.pkl
+
+# VSCode
+.vscode/
+
+# OS trash
+.DS_Store
+Thumbs.db
